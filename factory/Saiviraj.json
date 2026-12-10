@@ -1,0 +1,16 @@
+{
+	"name": "Saiviraj",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "31348c90-8f97-4bc1-b26c-ae422d1a92df",
+		"tenantId": "a23b3665-4863-4f25-984d-ca281fe62a74"
+	}
+}
