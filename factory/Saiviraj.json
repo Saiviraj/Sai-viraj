@@ -2,7 +2,8 @@
 	"name": "Saiviraj",
 	"properties": {
 		"globalConfigurations": {
-			"PolicyValidationEnabled": "true"
+			"PolicyValidationEnabled": "true",
+			"PipelineBillingEnabled": "true"
 		},
 		"trustModeClaimForMi": {
 			"value": "Disabled",
