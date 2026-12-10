@@ -1,6 +1,9 @@
 {
 	"name": "Saiviraj",
 	"properties": {
+		"globalConfigurations": {
+			"PolicyValidationEnabled": "true"
+		},
 		"trustModeClaimForMi": {
 			"value": "Disabled",
 			"editable": true,
